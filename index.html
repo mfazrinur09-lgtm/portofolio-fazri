@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio - Muhamad Fazri Nur Iman</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">Fazri<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#cv">CV</a></li>
+        <li><a href="#certificates">Sertifikat</a></li>
+        <li><a href="#projects">Project</a></li>
+        <li><a href="#contact">Kontak</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-greeting">Halo, saya 👋</p>
+        <h1 class="hero-name">Muhamad Fazri<br /><span>Nur Iman</span></h1>
+        <p class="hero-role">Siswa Jurusan <strong>TJKT</strong> · Teknik Jaringan Komputer &amp; Telekomunikasi</p>
+        <p class="hero-desc">
+          Seorang pelajar yang antusias di bidang jaringan dan teknologi komputer.
+          Di sini saya mendokumentasikan perjalanan belajar saya melalui sertifikat dan project yang telah saya kerjakan.
+        </p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn btn-primary">Lihat Project</a>
+          <a href="#certificates" class="btn btn-outline">Sertifikat Saya</a>
+        </div>
+      </div>
+      <div class="hero-avatar">
+        <div class="avatar-wrapper">
+          <img src="assets/foto.jpg" alt="Foto Fazri" class="avatar-img" onerror="this.style.display='none'; document.getElementById('avatarFallback').style.display='flex'" />
+          <div class="avatar-placeholder" id="avatarFallback" style="display:none;">
+            <i class="fas fa-user"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <a href="#about"><i class="fas fa-chevron-down"></i></a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="container">
+      <h2 class="section-title">Tentang Saya</h2>
+      <div class="about-grid">
+        <div class="about-info">
+          <p>
+            Saya adalah siswa jurusan <strong>Teknik Jaringan Komputer dan Telekomunikasi (TJKT)</strong>
+            yang memiliki minat besar di bidang jaringan komputer, teknologi informasi, dan pengembangan sistem.
+          </p>
+          <p>
+            Selama masa sekolah, saya aktif mengikuti berbagai pelatihan dan mendapatkan sertifikat kompetensi
+            sebagai bukti kemampuan saya. Saya juga mengerjakan berbagai project yang didokumentasikan dengan baik.
+          </p>
+          <div class="skills">
+            <h3>Skill</h3>
+            <div class="skill-tags">
+              <span class="tag">Jaringan Komputer</span>
+              <span class="tag">Cisco Packet Tracer</span>
+              <span class="tag">Linux</span>
+              <span class="tag">Mikrotik</span>
+              <span class="tag">Troubleshooting</span>
+              <span class="tag">Dokumentasi</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card">
+            <i class="fas fa-certificate stat-icon"></i>
+            <span class="stat-num" id="certCount">3</span>
+            <span class="stat-label">Sertifikat</span>
+          </div>
+          <div class="stat-card">
+            <i class="fas fa-folder-open stat-icon"></i>
+            <span class="stat-num" id="projCount">3</span>
+            <span class="stat-label">Project</span>
+          </div>
+          <div class="stat-card">
+            <i class="fas fa-graduation-cap stat-icon"></i>
+            <span class="stat-num">TJKT</span>
+            <span class="stat-label">Jurusan</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CV -->
+  <section class="section cv-section" id="cv">
+    <div class="container">
+      <h2 class="section-title">CV Saya</h2>
+      <p class="section-subtitle">Download atau lihat CV saya</p>
+      <div class="cv-card">
+        <div class="cv-left">
+          <div class="cv-icon-wrap">
+            <i class="fas fa-file-user"></i>
+          </div>
+          <div class="cv-meta">
+            <h3>Muhamad Fazri Nur Iman</h3>
+            <p>Siswa Jurusan TJKT · Teknik Jaringan Komputer &amp; Telekomunikasi</p>
+            <span class="cv-filename"><i class="fas fa-file-pdf"></i> CV_Fazrinuriman.pdf</span>
+          </div>
+        </div>
+        <div class="cv-actions">
+          <a href="assets/cv/CV_Fazriiman.png" target="_blank" class="btn btn-outline cv-btn">
+            <i class="fas fa-eye"></i> Lihat CV
+          </a>
+          <a href="assets/cv/CV_Fazrinuriman.pdf" download="CV_Muhamad_Fazri_Nur_Iman.pdf" class="btn btn-primary cv-btn">
+            <i class="fas fa-download"></i> Download CV
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATES -->
+  <section class="section certificates" id="certificates">
+    <div class="container">
+      <h2 class="section-title">Sertifikat</h2>
+      <p class="section-subtitle">Sertifikat yang saya peroleh selama masa sekolah</p>
+      <div class="cert-grid" id="certGrid">
+
+        <div class="cert-card">
+          <div class="cert-img-wrap">
+            <img src="assets/certificates/cert-bbj.png" alt="Sertifikat BBJ" onerror="this.parentElement.classList.add('no-img')" />
+            <div class="cert-overlay">
+              <a href="assets/certificates/cert-bbj.png" target="_blank" class="cert-view-btn">
+                <i class="fas fa-eye"></i> Lihat
+              </a>
+            </div>
+          </div>
+          <div class="cert-info">
+            <h3 class="cert-title">Sertifikat BBJ</h3>
+            <p class="cert-issuer"><i class="fas fa-building"></i> BBJ</p>
+            <p class="cert-date"><i class="fas fa-calendar"></i> 2024</p>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-img-wrap">
+            <img src="assets/certificates/cert-bughunting.png" alt="Sertifikat Bug Hunting" onerror="this.parentElement.classList.add('no-img')" />
+            <div class="cert-overlay">
+              <a href="assets/certificates/cert-bughunting.png" target="_blank" class="cert-view-btn">
+                <i class="fas fa-eye"></i> Lihat
+              </a>
+            </div>
+          </div>
+          <div class="cert-info">
+            <h3 class="cert-title">Sertifikat Bug Hunting</h3>
+            <p class="cert-issuer"><i class="fas fa-building"></i> Bug Hunting</p>
+            <p class="cert-date"><i class="fas fa-calendar"></i> 2024</p>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-img-wrap">
+            <img src="assets/certificates/cert-ce.png" alt="Sertifikat CE" onerror="this.parentElement.classList.add('no-img')" />
+            <div class="cert-overlay">
+              <a href="assets/certificates/cert-ce.png" target="_blank" class="cert-view-btn">
+                <i class="fas fa-eye"></i> Lihat
+              </a>
+            </div>
+          </div>
+          <div class="cert-info">
+            <h3 class="cert-title">Cybersecurity Essentials</h3>
+            <p class="cert-issuer"><i class="fas fa-building"></i> Cisco Networking Academy</p>
+            <p class="cert-date"><i class="fas fa-calendar"></i> 24 Jan 2026</p>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-img-wrap">
+            <img src="assets/certificates/cert-itc.png" alt="Sertifikat ITC" onerror="this.parentElement.classList.add('no-img')" />
+            <div class="cert-overlay">
+              <a href="assets/certificates/cert-itc.png" target="_blank" class="cert-view-btn">
+                <i class="fas fa-eye"></i> Lihat
+              </a>
+            </div>
+          </div>
+          <div class="cert-info">
+            <h3 class="cert-title">Sertifikat ITC</h3>
+            <p class="cert-issuer"><i class="fas fa-building"></i> ITC</p>
+            <p class="cert-date"><i class="fas fa-calendar"></i> 2024</p>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-img-wrap">
+            <img src="assets/certificates/cert-ojo.png" alt="Sertifikat OJO" onerror="this.parentElement.classList.add('no-img')" />
+            <div class="cert-overlay">
+              <a href="assets/certificates/cert-ojo.png" target="_blank" class="cert-view-btn">
+                <i class="fas fa-eye"></i> Lihat
+              </a>
+            </div>
+          </div>
+          <div class="cert-info">
+            <h3 class="cert-title">Sertifikat OJO</h3>
+            <p class="cert-issuer"><i class="fas fa-building"></i> OJO</p>
+            <p class="cert-date"><i class="fas fa-calendar"></i> 2024</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <h2 class="section-title">Project</h2>
+      <p class="section-subtitle">Dokumentasi project yang telah saya kerjakan</p>
+      <div class="proj-grid" id="projGrid">
+
+        <div class="proj-card">
+          <div class="proj-icon">
+            <i class="fas fa-network-wired"></i>
+          </div>
+          <div class="proj-info">
+            <h3 class="proj-title">Laporan Hasil PKL</h3>
+            <p class="proj-desc">
+              Laporan hasil Praktik Kerja Lapangan (PKL) yang mencakup kegiatan, pengalaman, dan ilmu yang diperoleh selama pelaksanaan PKL.
+            </p>
+            <div class="proj-tags">
+              <span class="tag-sm">PKL</span>
+              <span class="tag-sm">Dokumentasi</span>
+            </div>
+            <div class="proj-links">
+              <a href="assets/projects/project1.pdf" target="_blank" class="proj-btn">
+                <i class="fas fa-file-alt"></i> Lihat Dokumentasi
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="proj-card">
+          <div class="proj-icon">
+            <i class="fas fa-server"></i>
+          </div>
+          <div class="proj-info">
+            <h3 class="proj-title">Hasil Project Saya</h3>
+            <p class="proj-desc">
+              Kumpulan hasil project yang telah saya kerjakan selama masa sekolah di jurusan TJKT.
+            </p>
+            <div class="proj-tags">
+              <span class="tag-sm">TJKT</span>
+              <span class="tag-sm">Project</span>
+            </div>
+            <div class="proj-links">
+              <a href="https://drive.google.com/drive/folders/1YHEeeZoZNlgMZZRat8sUX07h9Q3mDt3P?usp=sharing" target="_blank" class="proj-btn">
+                <i class="fab fa-google-drive"></i> Lihat di Google Drive
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <h2 class="section-title">Kontak</h2>
+      <p class="section-subtitle">Hubungi saya melalui</p>
+      <div class="contact-grid">
+        <button onclick="copyEmail()" class="contact-card" id="emailCard" title="Klik untuk copy email">
+          <i class="fas fa-envelope contact-icon"></i>
+          <span class="contact-label">Email</span>
+          <span class="contact-value">mfazrinur.09@gmail.com</span>
+          <span class="copy-hint" id="copyHint"><i class="fas fa-copy"></i> Klik untuk copy</span>
+        </button>
+        <a href="https://wa.me/6285174358210" target="_blank" class="contact-card">
+          <i class="fab fa-whatsapp contact-icon"></i>
+          <span class="contact-label">WhatsApp</span>
+          <span class="contact-value">+62 851-7435-8210</span>
+        </a>
+        <a href="https://instagram.com/username" target="_blank" class="contact-card">
+          <i class="fab fa-instagram contact-icon"></i>
+          <span class="contact-label">Instagram</span>
+          <span class="contact-value">@username</span>
+        </a>
+        <a href="https://www.linkedin.com/in/m-fazri-nur-iman-9b7a25319/" target="_blank" class="contact-card">
+          <i class="fab fa-linkedin contact-icon"></i>
+          <span class="contact-label">LinkedIn</span>
+          <span class="contact-value">m-fazri-nur-iman</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2025 Muhamad Fazri Nur Iman · Siswa TJKT</p>
+    <p class="footer-note">Dibuat dengan <i class="fas fa-heart"></i> sebagai portofolio pribadi</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
